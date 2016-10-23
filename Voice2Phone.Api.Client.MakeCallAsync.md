@@ -1,1 +1,0 @@
-Places a phone call using Voice2Phone Outbound calling REST API
