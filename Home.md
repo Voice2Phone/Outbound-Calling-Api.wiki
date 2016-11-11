@@ -1,1 +1,3 @@
-Welcome to the Outbound-Calling-Api wiki!
+Welcome to the Outbound Phone Calling Api wiki!
+
+[Getting Started](https://github.com/Voice2Phone/Outbound-Calling-Api/wiki/Getting-Started)
