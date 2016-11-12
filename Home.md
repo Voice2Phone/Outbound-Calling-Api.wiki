@@ -70,9 +70,9 @@ namespace TestApp
 
         static  void Main(string[] args)
         {
-            string yourSercretApiCode = "0bd514ffc2135c4de8cb9c9c7e8f15f20912";
-            string yourPhone = "7789602591";
-            string yourCountryCode = "CA";
+            string yourSercretApiCode = "< Your Secret Api Key >";
+            string yourPhone = "< Your Phone Number >";
+            string yourCountryCode = "< Two letter country code >";
             
            var response =  MakeCall(
                 yourSercretApiCode, 
